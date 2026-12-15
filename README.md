@@ -1,33 +1,33 @@
-# Titre de l'installation
+# OVERDRIVE
 
 Phrase choc : ...
 
-- Type de projet : installation immersive et interactive
-- Auteur : ...
+- Type de projet : Installation immersive et interactive
+- Auteur : GEOVANNI
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible (ex. : les familles avec des enfants de 6 à 12 ans qui visitent un musée) : ...
+Nommer le public cible: Pour les gens de 18+ et pour les amateurs de l'ambiance et le style retro futuristique, ou bien Cyberpunk, avec des experiences immersives interactives.
 
-Ce qui est important pour ce public : ...
-
+Ce qui est important pour ce public : Une immersion totale qui fait sentir aux visiteurs, être partie comme personnage ou faire partie de l'histoire, ainsi qu'une expérience immersive qui sort du conventionnel
+ 
 ### Le lieu
 
-- Où l'installation est présentée (musée, salle, extérieur) : ...
-- Contraintes du lieu (superficie, éclairage, électricité, accès) : ...
+- Où l'installation est présentée (musée, salle, extérieur) : Une salle intérieur fermée, qui ressemble au type entrepôt industriel, ou style urbain néon.
+- Contraintes du lieu (superficie, éclairage, électricité, accès) : L'obcurité total est necessaire, pour faire ressortir les néons et projections, Alimentation électrique constante et renforcée, pour avoir les écrans et les éclairages LED fonctionnels.
 
 ### La concurrence
 
 | Installation ou expérience comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Aux Escape Game thématiques | Forte immersion( narrative et logique resolution des énigmes)| Très basé sur la logique et analyse, souvent un seul acteur pour le guidage | L'intégration d'un vrai comptoir d'accueil où le personnel incarne des personnages imprévisibles et hostiles avec le style des personnages Cyberpunk. |
+| Musées Thematiques | Décors spectaculaire et bon expérience sociale | Experience passive ou plus simple: Le visiteur ne participe pas trop sur une expérience tel quelle, sinon plus sur observation. | Le nouveaux visiteurs seront traités comme un « étranger » sans statut et doit interagir physiquement avec le lieu et le personnel pour débloquer son expérience. |
 
 ## 2. Le concept
 
-- Description et intrigue (ou thème) : ...
+- Description et intrigue (ou thème) : L'inpiration vient de l'ambiance brutel et sans régles de Night City (Cyberpunk), OVERDRIVE plonge les nouveaux visiteurs dans un comptoir(BAR) clandestin de rue. Dès leur entrée, les participants sont perçus comme des « étrangers » (outsiders) en territoire inconnu. Les personnel du lieu imposent leurs propres règles: pour obtenir leur commande et gagner le respect du personnel, les visiteurs doivent s'adapter, négocier et interagir avec les terminaux et objets de la table, ressoudre des enigmes en achetant certains produits(boissons ou même de marchandise Cyberpunk).
 - Durée de l'expérience et nombre de visiteurs en même temps : ...
 - Opérateur ou acteur nécessaire : ...
 
