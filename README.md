@@ -114,7 +114,7 @@ Insérez l'image ici
 | Palier | Récompense |
 |---|---|
 | 1 | 20$ Ton nom affiché sur la liste des « alliés tolérés » à l'entrée du bar + possibilité à participer au tirage acces VIP | 
-| 2 | 35$ Entre entrée de la session de 30 minutes à OVERDRIVE + possibilité de gagner des récompenses, pour être fan de Cyberpunk  |  
+| 2 | 35$ Session de 30 minutes à OVERDRIVE + possibilité de gagner des récompenses, pour être fan de Cyberpunk |  
 | 3 | 100$ Accès VIP pour 2 personnes avec statut alliés dès l'arrivée + un article exclusif de marchandise Cyberpunk, réputation amelioré pour avoir encore plus des récompenses de marchandise. |
 
 - Promotion de la campagne (1 stratégie) : Diffusion de courtes vidéos (Instagram - Tiktok) (pourquoi elle rejoint le public cible : Ce format attire directement les jeunes adultes de 18+ fans de culture Cyberpunk et génère de la curiosité sur les réseaux sociaux).
