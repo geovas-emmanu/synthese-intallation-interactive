@@ -64,7 +64,7 @@ Insérez l'image ici
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
-![Scenario d'interaction](Gemini_Scenariod'interaction.jpg)
+![Scenario d'interaction](Gemini_Scenariod'interaction.jpeg)
 
 - Montage visuel de l'installation en situation :
 
