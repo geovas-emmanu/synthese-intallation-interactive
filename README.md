@@ -54,7 +54,7 @@ Insérez l'image ici
     - Quel est le lien avec le projet? Le contraste aggresif, l'obscurité urbain et neons vifs, amene à l'esthetique Night City
 - Typographies (au moins 2 graisses, pour la signalisation et les consignes) : Orbitron(Bold) pour la signalisation, Silkscreen(Regular) pour les menus et consignes
     - Quel est le lien avec le projet? L'esthetique urbaine, avec un melange retro et moderne
-- Ambiance sonore et lumineuse : 
+- Ambiance sonore et lumineuse : Éclairage très fort par des tubes néon, des projections dynamiques ; bande sonore: synthwave, de pluie battante, de grésillements électriques.
 
 ## 4. La maquette
 
