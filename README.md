@@ -27,19 +27,19 @@ Ce qui est important pour ce public : Une immersion totale qui fait sentir aux v
 
 ## 2. Le concept
 
-- Description et intrigue (ou thème) : L'inpiration vient de l'ambiance brutel et sans régles de Night City (Cyberpunk), OVERDRIVE plonge les nouveaux visiteurs dans un comptoir(BAR) clandestin de rue. Dès leur entrée, les participants sont perçus comme des « étrangers » (outsiders) en territoire inconnu. Les personnel du lieu imposent leurs propres règles: pour obtenir leur commande et gagner le respect du personnel, les visiteurs doivent s'adapter, négocier et interagir avec les terminaux et objets de la table, ressoudre des enigmes en achetant certains produits(boissons ou même de marchandise Cyberpunk).
-- Durée de l'expérience et nombre de visiteurs en même temps : ...
-- Opérateur ou acteur nécessaire : ...
+- Description et intrigue (ou thème) : L'inpiration vient de l'ambiance brutel et sans régles de Night City (Cyberpunk), OVERDRIVE plonge les nouveaux visiteurs dans un comptoir(BAR) clandestin de rue. Dès leur entrée, les participants sont perçus comme des « étrangers » (outsiders) en territoire inconnu. Les personnel du lieu imposent leurs propres règles: pour obtenir leur commande et gagner le respect du personnel, les visiteurs doivent s'adapter, négocier et interagir avec le personnel, ressoudre des enigmes en achetant certains produits(boissons ou même de marchandise Cyberpunk).
+- Durée de l'expérience et nombre de visiteurs en même temps : 30 minutes par session, accueillant un maximum de 4 à 7 visiteurs simultanément au comptoir
+- Opérateur ou acteur nécessaire : Oui, 2 acteurs/opérateurs jouent le rôle des barmans au comptoir, (ils mènent l'interaction sociale, imposent les défis et déclenchent certains événements audiovisuels en direct) + un technicien en régie cachée.
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au moins 5 sur 6 : engagement sensoriel, conception spatiale, signaux visuels et sonores, interactivité et agentivité, technologie invisible, narration -->
 
-- **Engagement sensoriel** (quels sens sont sollicités ?) : ...
-- **Conception spatiale** (quel parcours les visiteurs suivent-ils ?) : ...
-- **Signaux visuels et sonores** : ...
-- **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : ...
-- **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) : ...
+- **Engagement sensoriel** (quels sens sont sollicités ?) : La vue, l'ouïe et le toucher, le goût et l'odorat
+- **Conception spatiale** (quel parcours les visiteurs suivent-ils ?) : Un parcours semi-linéaire en trois zones, 1.- L'entre sombre servant de zone de contrôle et de mise en condition, 2.- le comptoir central en U entouré de murs d'écrans et de câbles apparents, 3.- Zone central grand qui se trouve entre le comptoir central en U(Zone plus libre pour resoudre certains enigmes, et interagir).
+- **Signaux visuels et sonores** : Des bandeaux LED intégrés au comptoir passent à rouge alerte (méfiance envers l'étranger) à bleu (validation), accompagnés de sons de scan biométrique et en mettant une photo par caméra caché au comptoir, pour montrer les visiteurs comme des inconnus ou étrangers.
+- **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : le visiteur modifie en temps réel l'éclairage de sa place, débloque des « menus secrets » projetés sur la table et influence l'attitude du personnel pour améliorer sa réputation. 
+- **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) : Ce n'est pas trop necessaire, l'esthetique Cyberpunk ne pas necessairement faite pour cacher ses imperfections
 - **Narration** (quelle est l'histoire ou le thème ?) : ...
 
 ### En quoi le concept répond aux attentes du public
