@@ -60,7 +60,7 @@ Insérez l'image ici
 
 - Plan du lieu et parcours du visiteur :
 
-Insérez l'image ici
+Gemini_Montage-Visuel.jpeg
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
@@ -127,6 +127,6 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre de l'image », par Gemini, [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : Gemini
