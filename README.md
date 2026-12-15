@@ -60,15 +60,15 @@ Insérez l'image ici
 
 - Plan du lieu et parcours du visiteur :
 
-Gemini_Montage-Visuel.jpeg
+![Plan du lieu](Gemini_Plandulieu.jpeg)
 
 - Scénario d'interaction (diagramme de flux : action du visiteur → réaction de l'installation) :
 
-Insérez l'image ici
+![Scenario d'interaction](Gemini_Scenariod'interaction.jpg)
 
 - Montage visuel de l'installation en situation :
 
-Insérez l'image ici
+![Montage Visuel](Gemini_Montage-Visuel.jpeg)
 
 ## 5. Le plan de développement
 
