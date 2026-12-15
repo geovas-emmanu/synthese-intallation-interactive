@@ -1,6 +1,6 @@
 # OVERDRIVE
 
-Phrase choc : ...
+Phrase choc : Aucune règle, aucun privilège : ici, les étrangers doivent gagner leur place
 
 - Type de projet : Installation immersive et interactive
 - Auteur : GEOVANNI
