@@ -44,17 +44,17 @@ Ce qui est important pour ce public : Une immersion totale qui fait sentir aux v
 
 ### En quoi le concept répond aux attentes du public
 
-...
+En mettant au visiteur dans une situation de "danger", un ou donnant le sentiment de menace, pour avoir une experience immersive plus réaliste
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et lumineuse : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Noir profond, Jaune acide, Cyan électrique et Rouge alarme.(NEON)
+    - Quel est le lien avec le projet? Le contraste aggresif, l'obscurité urbain et neons vifs, amene à l'esthetique Night City
+- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : Orbitron(Bold) pour la signalisation, Silkscreen(Regular) pour les menus et consignes
+    - Quel est le lien avec le projet? L'esthetique urbaine, avec un melange retro et moderne
+- Ambiance sonore et lumineuse : 
 
 ## 4. La maquette
 
