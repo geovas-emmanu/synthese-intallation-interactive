@@ -27,7 +27,7 @@ Ce qui est important pour ce public : Une immersion totale qui fait sentir aux v
 
 ## 2. Le concept
 
-- Description et intrigue (ou thème) : L'inpiration vient de l'ambiance brutel et sans régles de Night City (Cyberpunk), OVERDRIVE plonge les nouveaux visiteurs dans un comptoir(BAR) clandestin de rue. Dès leur entrée, les participants sont perçus comme des « étrangers » (outsiders) en territoire inconnu. Les personnel du lieu imposent leurs propres règles: pour obtenir leur commande et gagner le respect du personnel, les visiteurs doivent s'adapter, négocier et interagir avec le personnel, ressoudre des enigmes en achetant certains produits(boissons ou même de marchandise Cyberpunk).
+- Description et intrigue (ou thème) : L'inspiration vient de l'ambiance brutel et sans régles de Night City (Cyberpunk), OVERDRIVE plonge les nouveaux visiteurs dans un comptoir(BAR) clandestin de rue. Dès leur entrée, les participants sont perçus comme des « étrangers » (outsiders) en territoire inconnu. Les personnel du lieu imposent leurs propres règles: pour obtenir leur commande et gagner le respect du personnel, les visiteurs doivent s'adapter, négocier et interagir avec le personnel, ressoudre des enigmes en achetant certains produits(boissons ou même de marchandise Cyberpunk).
 - Durée de l'expérience et nombre de visiteurs en même temps : 30 minutes par session, accueillant un maximum de 4 à 7 visiteurs simultanément au comptoir
 - Opérateur ou acteur nécessaire : Oui, 2 acteurs/opérateurs jouent le rôle des barmans au comptoir, (ils mènent l'interaction sociale, imposent les défis et déclenchent certains événements audiovisuels en direct) + un technicien en régie cachée.
 
