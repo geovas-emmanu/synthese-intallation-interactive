@@ -74,40 +74,40 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : 
-- Tâche : 
-- Tâche : 
-- Intervenants : 
-- Livrable de fin de phase :
+- Tâche : Rédaction du scénario interactif, des énigmes liées aux produits et des répliques des barmans.
+- Tâche : Création du plan spatial du bar en U, du circuit de surveillance (caméra cachée) et du parcours visiteur.
+- Tâche : Réalisation du moodboard, de l'identité visuelle et tests techniques des rubans LED et projections.
+- Intervenants : Concepteur multimédia, scénariste narratif, Designer d'espace.
+- Livrable de fin de phase : Dossier de conception complet, plans finaux et prototype des effets visuels.
 
 ### Production
 
-- Tâche : 
-- Tâche : 
-- Tâche : 
-- Intervenants : 
-- Livrable de fin de phase : 
+- Tâche : Construction du décor: comptoir en U, zone d'entrée sombre, installation des néons et câbles).
+- Tâche : Création des effets projetés comme interface de scan biométrique, menus secrets, écrans muraux et de la bande sonore.
+- Tâche : Programmation du système interactif reliant les actions au comptoir aux changements de lumière (rouge et bleu).
+- Intervenants : Scénographe, programmeur interactif, artiste motion design et concepteur sonore.
+- Livrable de fin de phase : Bar installé avec tous les équipements audiovisuels et interactives.
 
 ### Postproduction
 
-- Tâche : 
-- Tâche : 
-- Tâche : 
-- Intervenants : 
-- Livrable de fin de phase : 
+- Tâche : Calibrage de la caméra cachée, des projecteurs et synchronisation des LED et des sons.
+- Tâche : Répétitions avec les deux acteurs/barmans pour ajuster le rythme des énigmes et le niveau d'hostilité théâtrale.
+- Tâche : Un groupe des testeurs (18+) pour vérifier le confort et la sécurité.
+- Intervenants : Intégrateur multimédia, acteurs/barmans, testeurs.
+- Livrable de fin de phase : Installation prêt et sécuritaire pour accueillir le public.
 
 ### Opération
 
-- Tâche : 
-- Tâche : 
-- Tâche : 
-- Intervenants : 
-- Livrable (ou mesure de succès) : 
+- Tâche : Contrôle de l'âge (18+) à l'entrée, service au bar et animation interactive des sessions de 30 minutes.
+- Tâche : Entretien quotidien du matériel (caméras, LEDs, projecteurs) et nettoyage du comptoir avant chaque ouverture.
+- Tâche : Démontage de l'installation à la fin de l'événement.
+- Intervenants : Barmans/acteurs, technicien en régie, personnel de sécurité/accueil.
+- Livrable (ou mesure de succès) : Satisfaction élevée des visiteurs.
 
 ### Les risques et la sécurité
 
-- Risque 1 :  (solution : ...)
-- Risque 2 :  (solution : ...)
+- Risque 1 : Malaise d'un visiteur face à l'attitude hostile des barmans ou à la sensation de menace (solution : avertissement clair à l'entrée sur la nature théâtrale de l'expérience, mot de sécurité pour diminuer l'intensite de jeu).
+- Risque 2 : Problème technique avec la caméra cachée, les projections ou les câbles apparents (solution : sécuriser et isoler tous les fils électriques accessibles aux visiteurs).
 
 ## 6. Le plan de financement
 
