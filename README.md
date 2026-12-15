@@ -74,40 +74,40 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : 
+- Tâche : 
+- Tâche : 
+- Intervenants : 
+- Livrable de fin de phase :
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : 
+- Tâche : 
+- Tâche : 
+- Intervenants : 
+- Livrable de fin de phase : 
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : 
+- Tâche : 
+- Tâche : 
+- Intervenants : 
+- Livrable de fin de phase : 
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : 
+- Tâche : 
+- Tâche : 
+- Intervenants : 
+- Livrable (ou mesure de succès) : 
 
 ### Les risques et la sécurité
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 :  (solution : ...)
+- Risque 2 :  (solution : ...)
 
 ## 6. Le plan de financement
 
@@ -117,13 +117,13 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) :  (pourquoi elle rejoint le public cible : ...)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : 
+- Ce qui le distingue de la concurrence : 
+- Pourquoi il pourrait attirer des contributeurs : 
 
 ## 8. Sources et crédits
 
