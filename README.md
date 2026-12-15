@@ -113,17 +113,17 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | 20$ | Ton nom affiché sur la liste des « alliés tolérés » à l'entrée du bar + possibilité à participer au tirage acces VIP
+| 2 | 35$ | Entre entrée de la session de 30 minutes à OVERDRIVE + possibilité de gagner des récompenses, pour être fan de Cyberpunk 
+| 3 | 100$ | Accès VIP pour 2 personnes avec statut alliés dès l'arrivée + un article exclusif de marchandise Cyberpunk, réputation amelioré pour avoir encore plus des récompenses de marchandise.
 
-- Promotion de la campagne (1 stratégie) :  (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Diffusion de courtes vidéos (Instagram - Tiktok) (pourquoi elle rejoint le public cible : Ce format attire directement les jeunes adultes de 18+ fans de culture Cyberpunk et génère de la curiosité sur les réseaux sociaux).
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : 
-- Ce qui le distingue de la concurrence : 
-- Pourquoi il pourrait attirer des contributeurs : 
+- Ce qui rend le projet innovant : OVERDRIVE, combine plusieurs références connues du monde Cyberpunk, et essaie de donner une expérience réaliste aux visiteurs.
+- Ce qui le distingue de la concurrence : Contrairement aux musées, l'expérience ici est suppossé d'être immersive et dynamique
+- Pourquoi il pourrait attirer des contributeurs :  Il répond à la forte popularité de l'univers Cyberpunk en proposant une aventure nocturne réaliste, sociale et unique.
 
 ## 8. Sources et crédits
 
