@@ -48,7 +48,7 @@ En mettant au visiteur dans une situation de "danger", un ou donnant le sentimen
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+![MOODBOARD](lopez_geovanni_moodboard-projet.jpg)
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Noir profond, Jaune acide, Cyan électrique et Rouge alarme.(NEON)
     - Quel est le lien avec le projet? Le contraste aggresif, l'obscurité urbain et neons vifs, amene à l'esthetique Night City
